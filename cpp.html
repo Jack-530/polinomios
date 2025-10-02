@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Polinomios en C++</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="C:\Users\Usuario\Downloads\polinomios.png">
+</head>
+<body>
+    <header>
+        <h1>Polinomios en C++</h1>
+       <nav>
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="cpp.html">Polinomios en C++</a>
+</nav>
+
+    </header>
+ 
+   <main>
+  <h2>Ejemplo en C++: Suma de Polinomios</h2>
+  <p>
+    A continuación presentamos un programa en <b>C++</b> que realiza la suma de dos polinomios paso a paso:
+  </p>
+
+  <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    // Definimos los polinomios como arreglos (vectores) de coeficientes.
+    // p1(x) = 2 + 3x + x^2
+    int p1[3] = {2, 3, 1};
+
+    // p2(x) = 1 - x + 4x^2
+    int p2[3] = {1, -1, 4};
+
+    // Creamos un arreglo para guardar la suma
+    int suma[3];
+
+    // Sumamos coeficiente por coeficiente
+    for (int i = 0; i &lt; 3; i++) {
+        suma[i] = p1[i] + p2[i];
+    }
+
+    // Mostramos el polinomio resultante
+    cout &lt;&lt; "Polinomio resultante: ";
+    cout &lt;&lt; suma[0] &lt;&lt; " + " 
+         &lt;&lt; suma[1] &lt;&lt; "x + " 
+         &lt;&lt; suma[2] &lt;&lt; "x^2" &lt;&lt; endl;
+
+    return 0;
+}
+  </pre>
+
+  <p>
+    <b>Explicación:</b><br>
+    - El programa define dos polinomios como arreglos de coeficientes.<br>
+    - Se recorre cada posición y se suman los coeficientes correspondientes.<br>
+    - Finalmente, se muestra el polinomio resultante en pantalla.<br><br>
+    <i>En este caso: (2 + 3x + x²) + (1 - x + 4x²) = 3 + 2x + 5x²</i>
+  </p>
+</main>
+
+</body>
+</html>

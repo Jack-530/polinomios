@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Operaciones con Polinomios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="C:\Users\Usuario\Downloads\polinomios.png">
+</head>
+<body>
+        <header>
+        <h1>Operaciones con Polinomios</h1>
+        <nav>
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="cpp.html">Polinomios en C++</a>
+</nav>
+
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Suma de polinomios</h2>
+            <p>Se suman los coeficientes de los términos semejantes.</p>
+            <p><b>Ejemplo:</b></p>
+            <p>(3x² + 2x + 5) + (2x² + 4x - 1)</p>
+            <p>= (3x² + 2x²) + (2x + 4x) + (5 - 1)</p>
+            <p>= 5x² + 6x + 4</p>
+        </div>
+
+        <div class="card">
+            <h2>Resta de polinomios</h2>
+            <p>Se cambian los signos del polinomio que se resta y luego se suman los semejantes.</p>
+            <p><b>Ejemplo:</b></p>
+            <p>(4x³ + 3x² - 2) - (2x³ + x² + 5)</p>
+            <p>= (4x³ - 2x³) + (3x² - x²) + (-2 - 5)</p>
+            <p>= 2x³ + 2x² - 7</p>
+        </div>
+
+        <div class="card">
+            <h2>Multiplicación de polinomios</h2>
+            <p>Cada término de un polinomio se multiplica por cada término del otro.</p>
+            <p><b>Ejemplo:</b></p>
+            <p>(x + 2)(x + 3)</p>
+            <p>= x·x + x·3 + 2·x + 2·3</p>
+            <p>= x² + 3x + 2x + 6</p>
+            <p>= x² + 5x + 6</p>
+        </div>
+
+        <div class="card">
+            <h2>División de polinomios</h2>
+            <p>Se utiliza el método de la división larga de polinomios o el método de Ruffini (cuando aplica).</p>
+            <p><b>Ejemplo (división larga):</b></p>
+            <p>Dividir: (x² + 3x + 2) ÷ (x + 1)</p>
+            <p>1) Se divide el primer término: x² ÷ x = x</p>
+            <p>2) Multiplicamos divisor: (x)(x+1) = x² + x</p>
+            <p>3) Restamos: (x² + 3x + 2) - (x² + x) = 2x + 2</p>
+            <p>4) Repetimos: (2x ÷ x = 2)</p>
+            <p>5) Multiplicamos: (2)(x+1) = 2x + 2</p>
+            <p>6) Restamos: (2x + 2) - (2x + 2) = 0</p>
+            <p><b>Resultado:</b> Cociente = x + 2, Resto = 0</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Laboratorio de Aplicaciones - Proyecto </p>
+    </footer>
+</body>
+</html>
